@@ -13,7 +13,7 @@ def query_cloudtuner(query: str):
     Returns:
         JSON response from CloudTuner API.
     """
-    url = "https://dashboard.cloudtuner.ai/chat-agent/simple-query"
+    url = "https://localhost/chat-agent/simple-query"
     headers = {"Content-Type": "application/json"}
     payload = {"query": query}
 
