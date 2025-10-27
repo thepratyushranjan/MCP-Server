@@ -38,13 +38,25 @@ MCP/
 
 ### Setup
 
-1. **Clone the repository** (if applicable):
+1. **Install UV package manager**
+   
+   For macOS/Linux:
    ```bash
-   git clone <https://github.com/thepratyushranjan/MCP-Server.git>
+   curl -LsSf https://astral.sh/uv/install.sh | sh
+   ```
+   
+   For Windows:
+   ```bash
+   powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+   ```
+
+2. **Clone the repository** (if applicable):
+   ```bash
+   git clone https://github.com/thepratyushranjan/MCP-Server.git
    cd MCP
    ```
 
-2. **Install dependencies using UV** (recommended):
+3. **Install dependencies using UV** (recommended):
    ```bash
    uv sync
    ```
@@ -54,7 +66,7 @@ MCP/
    pip install -r req.txt
    ```
 
-3. **Verify installation**:
+4. **Verify installation**:
    ```bash
    uv run python test_cursor_integration.py
    ```
@@ -87,12 +99,12 @@ The MCP server runs on:
 
 1. **Start the MCP server**:
    ```bash
-   uv run python main.py
+   uv run main.py
    ```
 
 2. **Verify server is running**:
    ```bash
-   uv run python test_cursor_integration.py
+   uv run client.py
    ```
 
 ### Using with Cursor IDE
